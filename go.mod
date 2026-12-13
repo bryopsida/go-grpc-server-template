@@ -1,6 +1,6 @@
 module github.com/bryopsida/go-grpc-server-template
 
-go 1.22.6
+go 1.25
 
 require (
 	github.com/dgraph-io/badger/v4 v4.5.1
@@ -23,7 +23,7 @@ require (
 	github.com/golang/snappy v0.0.3 // indirect
 	github.com/google/flatbuffers v24.12.23+incompatible // indirect
 	github.com/hashicorp/hcl v1.0.0 // indirect
-	github.com/klauspost/compress v1.17.11 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/magiconair/properties v1.8.7 // indirect
 	github.com/mitchellh/mapstructure v1.5.0 // indirect
 	github.com/pelletier/go-toml/v2 v2.2.3 // indirect
